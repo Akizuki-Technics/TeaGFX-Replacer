@@ -1,6 +1,8 @@
 # TeaGFX Replacer 
 **适用于茶引擎资源的资源原位替换与注入工具**
 
+***本项目从2026/01/21起正式吸收[DDSPatcher](https://github.com/XNTech/DDSPatcher)项目***
+
 `TeaGFX Replacer` 是一款资源修改设计的逆向工具。与提取器不同，它专注于将修改后的 `.dds` 贴图安全、精准地注入回原始的 `.svo` 或 `.afb` 容器中，是实现**游戏汉化、UI 定制及资源模组（MOD）**的核心组件。
 
 ---
